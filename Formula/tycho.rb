@@ -1,8 +1,8 @@
 class Tycho < Formula
   desc "Local-first coding agent supervisor and scheduler"
   homepage "https://github.com/firewalker06/tycho"
-  url "https://github.com/firewalker06/tycho/archive/refs/tags/v0.16.0.tar.gz"
-  sha256 "5af2e1edec801e63ec215cc90b08dcbb512074d5caa7b50787330443be1d429f"
+  url "https://github.com/firewalker06/tycho/archive/refs/tags/v0.17.0.tar.gz"
+  sha256 "bb3571d7f99326916cbaa6330820f916ed3a4660841b3cffe602d946dab9f070"
   license "MIT"
   head "https://github.com/firewalker06/tycho.git", branch: "main"
 
