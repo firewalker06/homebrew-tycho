@@ -7,9 +7,9 @@ class Tycho < Formula
   head "https://github.com/firewalker06/tycho.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/firewalker06/homebrew-tycho/releases/download/tycho-0.16.0"
-    sha256 cellar: :any, arm64_tahoe:  "e0e5818e2701605ad064e8676fa9e06a7d5ccfda6a09bfc0a5ffab19018f521b"
-    sha256 cellar: :any, x86_64_linux: "4ac9070157f2adf6e9bef5b6d4877e6139d5a6e6f16c893a03314dc419d33909"
+    root_url "https://github.com/firewalker06/homebrew-tycho/releases/download/tycho-0.17.0"
+    sha256 cellar: :any, arm64_tahoe:  "d513c8e01ea5fd61a8e58d37d5213380ed69cb44be45de3cb6353f6ec74f37a7"
+    sha256 cellar: :any, x86_64_linux: "b7b7b3e351c9c4bb9ef9db6965ba900fe6b5c3df3f3b6fe3f17a0b9202280852"
   end
 
   depends_on "go" => :build
